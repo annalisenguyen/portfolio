@@ -7,8 +7,8 @@ function Sidebar() {
       <div className="profile-section">
         <div className="profile-image-container">
           <img 
-            src="https://via.placeholder.com/300x300?text=Your+Photo" 
-            alt="Profile Photo" 
+            src="/profile.jpg" 
+            alt="Annalise Nguyen" 
             className="profile-image" 
             id="profileImage"
           />
@@ -34,6 +34,12 @@ function Sidebar() {
         <NavLink to="/resume" className="sidebar-link">
           Resume
         </NavLink>
+        <NavLink to="/cover-letter" className="sidebar-link">
+          Cover Letter
+        </NavLink>
+        <NavLink to="/portfolio" className="sidebar-link">
+          Portfolio
+        </NavLink>
       </nav>
 
       <div className="social-links">
@@ -43,7 +49,7 @@ function Sidebar() {
           </svg>
           LinkedIn
         </a>
-        <a href="mailto:your.email@example.com" className="social-button email">
+        <a href="mailto:annalise.nguyen05@gmail.com" className="social-button email">
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
             <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
             <polyline points="22,6 12,13 2,6"></polyline>

@@ -1,0 +1,92 @@
+.document-card {
+  background: var(--bg-primary);
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  padding: 1.5rem;
+}
+
+.document-card h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.4rem;
+  margin-bottom: 0.75rem;
+  color: var(--text-primary);
+}
+
+.document-card p {
+  color: var(--text-secondary);
+  line-height: 1.7;
+}
+
+.document-card p + p {
+  margin-top: 0.75rem;
+}
+
+.document-note {
+  margin-top: 1rem;
+  font-size: 0.9rem;
+  color: var(--accent-dark);
+}
+
+.document-link {
+  display: inline-block;
+  margin-top: 1.25rem;
+  color: var(--accent-dark);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.document-link:hover {
+  text-decoration: underline;
+}
+
+.document-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.25rem;
+}
+
+.resume-contact {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem 1rem;
+  margin-top: 0.75rem;
+  color: var(--text-secondary);
+}
+
+.resume-contact a {
+  color: var(--accent-dark);
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.resume-contact a:hover {
+  text-decoration: underline;
+}
+
+.resume-pdf {
+  display: inline-block;
+  margin-top: 1rem;
+  padding: 0.65rem 1rem;
+  border-radius: 10px;
+  background: var(--accent-color);
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.resume-pdf:hover {
+  background: var(--accent-dark);
+}
+
+.resume-plain {
+  margin-left: 1.1rem;
+}
+
+.resume-item h4 a {
+  color: var(--text-primary);
+  text-decoration: none;
+}
+
+.resume-item h4 a:hover {
+  color: var(--accent-dark);
+}
