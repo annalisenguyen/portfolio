@@ -2,6 +2,7 @@ import { Routes, Route } from 'react-router-dom'
 import Layout from './components/Layout'
 import Home from './pages/Home'
 import BlogPost from './pages/BlogPost'
+import Resume from './pages/Resume'
 
 function App() {
   return (
@@ -14,6 +15,11 @@ function App() {
       <Route path="/post/:slug" element={
         <Layout>
           <BlogPost />
+        </Layout>
+      } />
+      <Route path="/resume" element={
+        <Layout>
+          <Resume />
         </Layout>
       } />
     </Routes>

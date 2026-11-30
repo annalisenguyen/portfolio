@@ -131,7 +131,7 @@ let posts = [
   },
   {
     slug: 'digital-media-literature',
-    title: 'Research Paper: "The Impact of Digital Media on Modern Literature"',
+    title: 'Weaving in the Odyssey',
     category: 'academic',
     excerpt: 'An analysis of how digital platforms have transformed literary consumption...',
     date: '2024-01-20',

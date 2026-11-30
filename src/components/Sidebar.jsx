@@ -1,3 +1,4 @@
+import { NavLink } from 'react-router-dom'
 import './Sidebar.css'
 
 function Sidebar() {
@@ -25,6 +26,15 @@ function Sidebar() {
           the breadth and depth of my work.
         </p>
       </div>
+
+      <nav className="sidebar-nav" aria-label="Site">
+        <NavLink to="/" end className="sidebar-link">
+          Writing
+        </NavLink>
+        <NavLink to="/resume" className="sidebar-link">
+          Resume
+        </NavLink>
+      </nav>
 
       <div className="social-links">
         <a href="https://www.linkedin.com/in/annalise-nguyen" target="_blank" rel="noopener noreferrer" className="social-button linkedin">

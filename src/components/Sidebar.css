@@ -79,6 +79,30 @@
   line-height: 1.7;
 }
 
+.sidebar-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  position: relative;
+  z-index: 1;
+}
+
+.sidebar-link {
+  color: rgba(255, 255, 255, 0.85);
+  text-decoration: none;
+  font-weight: 500;
+  padding: 0.65rem 0.9rem;
+  border-radius: 10px;
+  border: 1px solid transparent;
+}
+
+.sidebar-link:hover,
+.sidebar-link.active {
+  background: rgba(165, 101, 95, 0.2);
+  border-color: rgba(165, 101, 95, 0.35);
+  color: white;
+}
+
 .social-links {
   display: flex;
   flex-direction: column;
