@@ -202,9 +202,9 @@ export function getPostBySlug(slug) {
  * Get all unique categories
  */
 export function getCategories() {
-  return [...new Set(posts.map(post => post.category))]
+  return [...new Set(posts.map(post => post.category))] 
 }
 
 // Posts are loaded directly from this file
-// To add, edit, or delete posts, modify the posts array above
+// To add, edit, or delete posts, modify the posts array above 
 
