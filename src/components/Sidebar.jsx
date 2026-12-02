@@ -14,7 +14,7 @@ function Sidebar() {
           />
         </div>
         <h1 className="name">Annalise Nguyen</h1>
-        <p className="title">Writer & Content Creator</p>
+        <p className="title">Writer & Educator</p>
       </div>
 
       <div className="about-section">

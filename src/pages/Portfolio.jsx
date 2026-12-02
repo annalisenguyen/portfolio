@@ -17,7 +17,7 @@ function Portfolio() {
     <div className="document-page">
       <header className="content-header">
         <h2 className="section-title">Editing</h2>
-        <p className="section-subtitle">This section highlights past examples of both developmental edits and copy edits on recommendation reports constructed by my peers at UNC.</p>
+        <p className="section-subtitle">This section highlights past examples of both developmental edits and copy edits on recommendation reports constructed by my peers at UNC. I worked on a team to complete the copy editing, see my edits in pink.</p>
       </header>
 
       <div className="document-grid">
