@@ -1,4 +1,3 @@
-import { Link } from 'react-router-dom'
 import resume from '../data/resume'
 import './Home.css'
 import './Resume.css'
@@ -82,7 +81,7 @@ function Resume() {
             <li key={item.title} className="resume-item">
               <div className="resume-item-header">
                 <h4>
-                  {item.href ? <Link to={item.href}>{item.title}</Link> : item.title}
+                  {item.title}
                 </h4>
                 <span>{item.dates}</span>
               </div>

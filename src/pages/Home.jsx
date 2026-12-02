@@ -42,19 +42,19 @@ function Home() {
 
       <WritingSection
         title="Creative Writing"
-        description="Fiction, poetry, and creative narratives"
+        description="This section features creative writing samples, specifically from my current poetry portfolio."
         posts={getPostsByCategory('creative')}
       />
 
       <WritingSection
         title="Academic Writing"
-        description="Research papers, essays, and scholarly articles"
+        description="This section highlights a recommendation report in response to the recent Chapel Hill Public Library budget cuts, as well as, examples of my academic writing styles."
         posts={getPostsByCategory('academic')}
       />
 
       <WritingSection
         title="Blog & Article Writing"
-        description="Informative articles, blog posts, and web content"
+        description="This section highlights original blog articles and web content. This lifestyle content, and much more, can also be found on my blog!"
         posts={getPostsByCategory('blog')}
       />
     </>

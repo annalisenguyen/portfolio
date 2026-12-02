@@ -7,16 +7,28 @@ function CoverLetter() {
     <div className="document-page">
       <header className="content-header">
         <h2 className="section-title">Cover Letter</h2>
-        <p className="section-subtitle">A letter to accompany applications and writing samples</p>
+        <p className="section-subtitle">This section features a sample cover letter to a teacher assistant position, written for professional development with UNC class ENGL300.</p>
       </header>
 
       <article className="document-card">
+        <h3>Cover Letter Sample</h3>
+        <object
+          data="/cover-letter-sample.pdf#view=FitH"
+          type="application/pdf"
+          className="document-pdf-preview"
+          aria-label="Cover Letter Sample PDF"
+        >
+          <p>
+            Preview unavailable in this browser.{' '}
+            <a href="/cover-letter-sample.pdf" target="_blank" rel="noopener noreferrer">
+              Open the cover letter PDF
+            </a>.
+          </p>
+        </object>
         <p>
-          This page is ready for your cover letter. The letter itself was not included with the resume,
-          so nothing has been written in its place.
-        </p>
-        <p>
-          Send the letter text or a PDF and it can be placed here, formatted like the rest of the site.
+          <a href="/cover-letter-sample.pdf" className="document-link" target="_blank" rel="noopener noreferrer">
+            Read Cover Letter (PDF) →
+          </a>
         </p>
         <Link to="/resume" className="document-link">Back to resume</Link>
       </article>

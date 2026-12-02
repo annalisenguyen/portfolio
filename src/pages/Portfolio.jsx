@@ -3,12 +3,12 @@ import './DocumentPage.css'
 
 const samples = [
   {
-    title: 'Copy Editing',
-    description: 'A before-and-after or marked-up editing sample will go here, showing line edits, clarity, and consistency.'
+    title: 'Copy Editing Sample',
+    href: '/copy-editing-sample.pdf'
   },
   {
-    title: 'Recommendation Report',
-    description: 'A recommendation report will go here, with the audience, findings, and the recommendation itself.'
+    title: 'Developmental Editing Sample',
+    href: '/developmental-editing-sample.pdf'
   }
 ]
 
@@ -16,16 +16,17 @@ function Portfolio() {
   return (
     <div className="document-page">
       <header className="content-header">
-        <h2 className="section-title">Portfolio</h2>
-        <p className="section-subtitle">Professional writing samples beyond published creative work</p>
+        <h2 className="section-title">Editing</h2>
+        <p className="section-subtitle">This section highlights past examples of both developmental edits and copy edits on recommendation reports constructed by my peers at UNC.</p>
       </header>
 
       <div className="document-grid">
         {samples.map((sample) => (
           <article key={sample.title} className="document-card">
             <h3>{sample.title}</h3>
-            <p>{sample.description}</p>
-            <p className="document-note">Sample not uploaded yet.</p>
+            <a href={sample.href} className="document-link" target="_blank" rel="noopener noreferrer">
+              View Editing Sample (PDF) →
+            </a>
           </article>
         ))}
       </div>

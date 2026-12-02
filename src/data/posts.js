@@ -19,6 +19,18 @@
 
 let posts = [
   {
+    slug: 'recommendation-report',
+    title: 'Recommendation Report',
+    category: 'academic',
+    excerpt: 'A recommendation report in response to the recent Chapel Hill Public Library budget cuts.',
+    author: 'Annalise Nguyen',
+    tags: ['recommendation report'],
+    content: `
+      <p>A recommendation report in response to the recent Chapel Hill Public Library budget cuts.</p>
+      <p><a href="/recommendation-report.pdf" target="_blank" rel="noopener noreferrer">Read Recommendation Report (PDF) →</a></p>
+    `
+  },
+  {
     slug: 'urban-echoes',
     title: 'Poetry Collection',
     category: 'creative',
@@ -127,75 +139,6 @@ let posts = [
         <br/>
         I think its time to say goodbye</p>
       </div>
-    `
-  },
-  {
-    slug: 'digital-media-literature',
-    title: 'Weaving in the Odyssey',
-    category: 'academic',
-    excerpt: 'An analysis of how digital platforms have transformed literary consumption...',
-    date: '2024-01-20',
-    author: 'Annalise Nguyen',
-    tags: ['research', 'literature', 'digital media'],
-    content: `
-      <h2>Abstract</h2>
-      <p>This paper examines the transformative impact of digital media on contemporary literature, analyzing shifts in consumption patterns, narrative structures, and reader engagement. Through quantitative and qualitative analysis of digital reading platforms, social media literature communities, and emerging narrative formats, this study reveals significant changes in how literature is created, distributed, and experienced.</p>
-      
-      <h2>Introduction</h2>
-      <p>The advent of digital media has fundamentally altered the landscape of literary production and consumption. Traditional publishing models have been disrupted by self-publishing platforms, while social media has created new spaces for literary expression and community building.</p>
-      
-      <h2>Methodology</h2>
-      <p>This research employs a mixed-methods approach, combining survey data from 500 digital readers with in-depth interviews of 20 authors and publishers. Additionally, content analysis was performed on 100 digital-first publications across various platforms.</p>
-      
-      <h2>Findings</h2>
-      <p>Key findings indicate that digital platforms have democratized literary production, enabling diverse voices to reach audiences without traditional gatekeepers. However, this has also led to challenges in quality control and discoverability. Reader engagement patterns show increased preference for serialized content and interactive narratives.</p>
-      
-      <h2>Conclusion</h2>
-      <p>The digital transformation of literature represents both opportunity and challenge. While barriers to entry have been lowered, the need for curation and quality standards remains critical. Future research should explore long-term impacts on literary culture and the evolution of narrative forms.</p>
-    `
-  },
-  {
-    slug: 'tips-aspiring-writers',
-    title: 'Fashion Feels: the psychology behind how you dress',
-    category: 'blog',
-    excerpt: 'Practical advice for writers at any stage of their journey...',
-    date: '2024-01-25',
-    author: 'Annalise Nguyen',
-    tags: ['writing tips', 'advice', 'craft'],
-    content: `
-      <p>Whether you're just starting out or looking to refine your craft, these ten tips can help guide your writing journey.</p>
-      
-      <h2>1. Write Regularly</h2>
-      <p>Consistency is key. Set aside time each day, even if it's just 15 minutes. The act of writing regularly builds discipline and helps develop your voice.</p>
-      
-      <h2>2. Read Widely</h2>
-      <p>Read across genres, time periods, and styles. Every book you read teaches you something about craft, structure, and storytelling.</p>
-      
-      <h2>3. Embrace the First Draft</h2>
-      <p>Your first draft doesn't need to be perfect. Give yourself permission to write badly. You can always revise later.</p>
-      
-      <h2>4. Find Your Writing Time</h2>
-      <p>Some writers are morning people, others are night owls. Experiment to find when you're most creative and productive.</p>
-      
-      <h2>5. Join a Writing Community</h2>
-      <p>Connect with other writers for feedback, support, and accountability. Writing can be lonely, but it doesn't have to be.</p>
-      
-      <h2>6. Keep a Notebook</h2>
-      <p>Ideas can strike at any time. Keep a notebook (or use your phone) to capture thoughts, observations, and snippets of dialogue.</p>
-      
-      <h2>7. Study the Craft</h2>
-      <p>Learn about plot structure, character development, dialogue, and pacing. Understanding the tools of the trade makes you a better writer.</p>
-      
-      <h2>8. Don't Compare Your Journey</h2>
-      <p>Every writer's path is different. Focus on your own growth rather than comparing yourself to others.</p>
-      
-      <h2>9. Revise Ruthlessly</h2>
-      <p>Writing is rewriting. Be willing to cut, rearrange, and completely rework sections. Your story will be stronger for it.</p>
-      
-      <h2>10. Stay Curious</h2>
-      <p>Writers are observers of the world. Stay curious about people, places, and experiences. Everything is potential material.</p>
-      
-      <p>Remember, writing is a journey, not a destination. Enjoy the process and keep writing!</p>
     `
   },
   {

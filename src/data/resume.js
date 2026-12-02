@@ -32,8 +32,7 @@ const resume = {
     {
       title: 'Fashion Feels: The psychology behind how you dress',
       venue: 'Coulture Magazine, Issue 18',
-      dates: 'April 2026',
-      href: '/post/tips-aspiring-writers'
+      dates: 'April 2026'
     }
   ],
   experience: [

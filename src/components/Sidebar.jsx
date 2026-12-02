@@ -20,10 +20,7 @@ function Sidebar() {
       <div className="about-section">
         <h2>About Me</h2>
         <p className="about-text">
-          Welcome to my writing portfolio. I am a passionate writer with expertise in creative writing, 
-          academic research, and blog/article writing. Through my work, I aim to engage, inform, and 
-          inspire readers across various genres and formats. Explore my writing samples below to see 
-          the breadth and depth of my work.
+          Welcome to my website and writing portfolio! My name is Annalise Nguyen, and I am a senior at the University of North Carolina, studying English &amp; Comparative Literature and Education. I plan on pursuing a career in teaching to help educate and foster the young minds of future generations. Beyond this, I run a personal lifestyle blog and aim to inspire readers across various genres and formats. Outside of academia, I love to travel, craft, and cook!
         </p>
       </div>
 
@@ -38,7 +35,7 @@ function Sidebar() {
           Cover Letter
         </NavLink>
         <NavLink to="/portfolio" className="sidebar-link">
-          Portfolio
+          Editing
         </NavLink>
       </nav>
 

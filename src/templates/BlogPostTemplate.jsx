@@ -25,7 +25,7 @@ function BlogPostTemplate({ post }) {
       <header className="blog-post-header">
         <div className="blog-post-meta">
           <span className="blog-post-category">{post.category}</span>
-          <span className="blog-post-date">{formatDate(post.date)}</span>
+          {post.date && <span className="blog-post-date">{formatDate(post.date)}</span>}
         </div>
         <h1 className="blog-post-title">{post.title}</h1>
         {post.author && (
